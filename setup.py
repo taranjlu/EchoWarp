@@ -12,7 +12,8 @@ setup(
     install_requires=[
         'PyAudio',
         'cryptography',
-        'chardet'
+        'chardet',
+        'psutil'
     ],
     entry_points={
         'console_scripts': [
