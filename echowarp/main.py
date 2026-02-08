@@ -80,7 +80,8 @@ def main():
         stop_util_event.set()
     finally:
         time.sleep(1)
-        input("Press Enter to exit...")
+        if sys.stdin.isatty():
+            input("Press Enter to exit...")
 
 
 if __name__ == "__main__":
